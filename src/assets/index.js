@@ -1,0 +1,6 @@
+export {default as img1} from "./bg1.jpg"
+export {default as img2} from "./bg2.jpg" 
+export {default as img3} from "./bg3.jpg"
+export {default as img4} from "./bg4.jpg"  
+export {default as img5} from "./bg5.jpg"
+export {default as img6} from "./bg6.jpg"
